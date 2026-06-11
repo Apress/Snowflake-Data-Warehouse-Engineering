@@ -1,6 +1,6 @@
 # Apress Source Code
 
-This repository accompanies [*Snowflake Data Warehouse Engineering*](https://www.link.springer.com/book/10.1007/979-8-8688-2628-3) by Martin Hander (Apress, 2026).
+This repository accompanies [*Snowflake Data Warehouse Engineering*](https://link.springer.com/book/9798868826276) by Martin Hander (Apress, 2026).
 
 [comment]: #cover
 ![Cover image](979-8-8688-2627-6.jpg)
